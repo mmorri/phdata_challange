@@ -91,3 +91,8 @@ The container uses an unprivileged user, exposes port 8000, and mounts `./model`
 - Automate artifact refresh via CI/CD, wiring `scripts/train_model.py` + `scripts/evaluate_model.py` in the pipeline.
 - Add monitoring hooks (latency, error rates, request volume) and structured log shipping.
 - Introduce feature drift detection using rolling window statistics on incoming payloads.
+
+## License
+
+The original solution is covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+The challenge materials, logo and supplied datasets retain their own terms.
