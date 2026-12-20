@@ -3,7 +3,7 @@
 Production-ready FastAPI service that serves a kNN house price model for the phData MLE project. The API enriches incoming requests with census demographics, supports minimal legacy feature payloads, and is packaged with Docker, automated evaluation, and integration tests.
 
 ## Quick Start
-1. Create virtual environment (Python 3.9):
+1. Create a virtual environment with Python 3.11:
    ```bash
    python -m venv .venv
    source .venv/bin/activate
@@ -72,7 +72,7 @@ pytest tests
 ```
 
 ## Continuous Integration
-Pushes and pull requests trigger `.github/workflows/ci.yml`, which provisions Python 3.9, installs dependencies, runs model training, records evaluation metrics, executes the pytest suite, and uploads the generated artifacts for inspection.
+Pushes and pull requests trigger `.github/workflows/ci.yml`. The workflow reads the Python version from `.python-version`, installs dependencies, trains and evaluates the model, runs pytest, and uploads the generated artifacts.
 
 ## Docker Workflow
 Build and run with Docker Compose (requires Docker Desktop):
